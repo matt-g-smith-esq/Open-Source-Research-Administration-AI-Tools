@@ -34,9 +34,6 @@ Built for the people who prepare and review proposals: Principal Investigators (
 - The Solicitation Navigator skill (smith-atlas-solicitation-navigator): the assistant instructions and the process reference (the Gift v. Sponsored Project checklist, the 39-element list, and the citation rules), in one installable package, as a `.skill` file and a matching `.zip`
 - Setup-and-use documentation
 
-A short overview video is available at:
-https://drive.google.com/file/d/1xCLt8AWIZN9jf8gK71BZit7DcCa9NCXY/view?usp=sharing
-
 ---
 
 Copyright 2026 Smith-Atlas LLC (SA-1011-V1). Licensed under the MIT License.
