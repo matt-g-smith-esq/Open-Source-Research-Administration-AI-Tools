@@ -29,7 +29,7 @@ Built by an attorney and contracts professional for the people who do this work 
 
 - A subscription to an AI assistant that supports Agent Skills, with code execution and file creation enabled. You are STRONGLY ENCOURAGED to obtain an ENTERPRISE-licensed tool with engineered controls or a contractual commitment not to use your contracts to train your provider's models.
 - Your playbooks in the assistant's Knowledge, either uploaded as .md files or connected from a GitHub repository.
-- Contracts in Word (.docx) format.
+- Uploaded contracts in Word (.docx) format.
 
 ## What's included
 
