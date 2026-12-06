@@ -20,7 +20,7 @@ Built for the people who prepare and review proposals: Principal Investigators (
 
 - **It does not make final determinations.** The Gift v. Sponsored Project result is preliminary. Your sponsored programs office makes the final determination under your institution's policy.
 - **It does not give advice.** It reports what the solicitation says. It does not decide eligibility, judge whether a cost is allowable, build or estimate budgets, draft proposal content, or recommend strategy.
-- **It does not use outside sources for facts.** Every value comes from the documents you upload, never from general knowledge, a prior year's solicitation, or a web search. If the solicitation references the Uniform Guidance (2 CFR 200), the FAR, or another authority, it notes the reference and points you to it without interpreting it.
+- **It does not use outside sources for facts.** Every value comes from the documents you upload, never from general knowledge, a prior year's solicitation, or a web search. If the solicitation references the Uniform Guidance (2 CFR Part 200), the Federal Acquisition Regulation (FAR), or another authority, it notes the reference and points you to it without interpreting it.
 - **It will not catch everything.** Every figure, deadline, and citation must be verified against the solicitation by the PI and the sponsored programs office, and the final proposal should route through your authorized official before submission.
 - **It is not a hosted service.** It runs inside your own AI assistant subscription.
 
