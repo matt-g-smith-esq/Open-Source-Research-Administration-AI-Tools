@@ -78,7 +78,7 @@ Smith-Atlas Contract Redline Direct (SA-1009-V2)
 **Description** (replace the link placeholder with a link to this guide):
 
 ```
-Reviews contracts against your organization's contracting playbooks and returns your Word document with suggested tracked changes and margin comments. Attach your contract as a Word (.docx) file to start. User guide: [LINK TO USER GUIDE]
+Reviews contracts against your organization's contracting playbooks and returns your Word document with suggested tracked changes and margin comments. Attach your contract as a Word (.docx) file to start.
 ```
 
 **Instructions** (recommended; this makes sure the skill handles every message in this assistant):
