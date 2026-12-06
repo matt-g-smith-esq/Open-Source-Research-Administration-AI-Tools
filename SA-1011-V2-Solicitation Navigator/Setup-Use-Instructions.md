@@ -1,6 +1,6 @@
 # Smith-Atlas Solicitation Navigator — Setup and Use Instructions
 
-**Version SA-1011-V1 (Gift v. Sponsored Project edition)**
+**Version SA-1011-V2**
 
 ## Contents
 
@@ -16,8 +16,8 @@
 
 | | |
 |---|---|
-| **Version** | SA-1011-V1 (Gift v. Sponsored Project edition) |
-| **Release date** | October 25, 2026 |
+| **Version** | SA-1011-V2 |
+| **Release date** | December 6, 2026 |
 | **Developer** | [Matt G. Smith](https://www.linkedin.com/in/mattgsmithesq/) |
 | **Contact** | matt@smith-atlas.com |
 | **Short description** | Gives a preliminary Gift v. Sponsored Project classification and extracts the requirements from a sponsor solicitation into a verifiable reference guide, so PIs and pre-award administrators can quickly see the full lift required to submit a proposal. Every answer carries a precise citation, including source file, printed page, PDF page, and section. |
