@@ -67,7 +67,7 @@ Make sure **code execution** and **file creation** are turned on in your AI tool
 
 ### Step 2 — Create the assistant
 
-Create a dedicated assistant (called a Project, GPT, orr agent, depending on your tool) and fill in these fields.
+Create a dedicated assistant (called a Project, GPT, or agent, depending on your tool) and fill in these fields.
 
 **Name**
 
