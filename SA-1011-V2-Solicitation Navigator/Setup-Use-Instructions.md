@@ -32,7 +32,7 @@ You are **strongly encouraged** to use an **enterprise-licensed** AI tool with e
 
 ## Using the assistant
 
-1. **Open your AI assistant** named "Smith-Atlas Solicitation Navigator (SA-1011-V1)" and select your provider's most capable model.
+1. **Open your AI assistant** named "Smith-Atlas Solicitation Navigator (SA-1011-V2)" and select your provider's most capable model.
 2. **Attach the solicitation and any amendments.** Upload the base solicitation and every amendment together, so the assistant can trace changes through the full chain. If the solicitation says another document governs (for example, a program element or division overview), upload that too.
 3. **Send a short request.** For example:
    ```
@@ -40,12 +40,7 @@ You are **strongly encouraged** to use an **enterprise-licensed** AI tool with e
    ```
 4. **Wait for the extraction.** The assistant reads the full document set and produces the complete guide in one pass. If the output is long enough to reach a length limit, it stops at the end of a category, says which category comes next, and offers to continue. Reply "continue" to get the rest.
 5. **Review the output.** See [Reading the output](#reading-the-output) below.
-6. **Optional: ask follow-up questions.** For example:
-   ```
-   Please provide more details about the evaluation criteria and scoring framework and weights.
-   ```
-   You can also ask it to list every shall/must/should/may statement, or upload an additional document (such as a new amendment) and ask it to extract that.
-7. **Export the output** and use it as a reference guide throughout proposal preparation and submission. Verify each item against the solicitation, and route the final proposal through your sponsored programs office or authorized official before submission.
+6. **Export the output** and use it as a reference guide throughout proposal preparation and submission. Verify each item against the solicitation, and route the final proposal through your sponsored programs office or authorized official before submission.
 
 ---
 
@@ -119,7 +114,7 @@ If your tool requires it, turn on **code execution**, and make sure the skill is
 
 ### Step 2 — Create the assistant
 
-Create a dedicated assistant (called a Project, GPT, Gem, or agent, depending on your tool) and fill in these fields.
+Create a dedicated assistant (called a Project, GPT, or agent, depending on your tool) and fill in these fields.
 
 **Name**
 
@@ -142,12 +137,12 @@ For every message in this assistant, use the smith-atlas-solicitation-navigator 
 **Conversation starter** (optional, if your tool supports them):
 
 ```
-Extract a solicitation's requirements
+I've uploaded a solicitation. Please extract everything I need to prepare and submit a proposal.
 ```
 
 ### Step 3 — Leave Knowledge empty
 
-The checklist, element list, and rules are all inside the skill, so nothing needs to be added to the assistant's Knowledge. Do not also add the older `Loader` or `Process` text files from the copy-and-paste version; two sets of instructions can conflict.
+The checklist, element list, and rules are all inside the skill, so nothing needs to be added to the assistant's Knowledge. 
 
 ### Step 4 — Test it
 
