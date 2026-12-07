@@ -1,4 +1,4 @@
-# Smith-Atlas Federal Cost Allowability Assistant: Setup and Use Instructions
+# Smith-Atlas Cost Allowability Assistant: Setup and Use Instructions
 
 **Version SA-1008-V2**
 
@@ -18,7 +18,7 @@
 | | |
 |---|---|
 | **Version** | SA-1008-V2 |
-| **Release date** | December 7, 2026 |
+| **Release date** | December 6, 2026 |
 | **Developer** | [Matt G. Smith](https://www.linkedin.com/in/mattgsmithesq/) |
 | **Contact** | matt@smith-atlas.com |
 | **Short description** | A conversational aid that helps principal investigators and research administrators evaluate whether a cost may be charged to a federal award. It confirms the governing cost principles, walks through the allowability, allocability, and reasonableness of the cost, and points to specific provisions to support the user's decision. One assistant serves all federal sponsors. |
@@ -33,7 +33,7 @@ You are **strongly encouraged** to use an **enterprise-licensed** AI tool with e
 
 ## Using the assistant
 
-1. **Open your AI assistant** named "Smith-Atlas Federal Cost Allowability Assistant (SA-1008-V2)" and select your provider's most capable model.
+1. **Open your AI assistant** named "Smith-Atlas Cost Allowability Assistant (SA-1008-V2)" and select your provider's most capable model.
 2. **Click the conversation starter that matches your award**, for example "federal grant or cooperative agreement" or "federal contract." Each starter tells the assistant your organization type, award type, and the cost principles that govern. If none fits or you're not sure, use the "not sure" starter, and the assistant will ask two quick questions.
 3. **Answer Step 1 of 2: sponsor and award terms.** Name the federal agency that funds the award (for a subaward, the prime sponsor and who issued your subaward). If you have the Notice of Award or award-specific terms on this kind of cost, upload or paste them. This is optional, but award terms can change the answer.
 4. **Answer Step 2 of 2: your cost question.** Describe what the cost is, about how much it costs (and for a purchase, whether it was competitively bid), why the project needs it, when it was or will be incurred, and whether it's charged 100% to this award or split. For example:
@@ -95,19 +95,13 @@ Create a dedicated assistant (called a Project, GPT, Gem, or agent, depending on
 **Name**
 
 ```
-Smith-Atlas Federal Cost Allowability Assistant (SA-1008-V2)
-```
-
-If your tool limits names to 30 characters (Microsoft 365 Copilot agents do), use:
-
-```
-Cost Allowability Assistant V2
+Cost Allowability Assistant (SA-1008-V2)
 ```
 
 **Description** (add a link to your copy of these instructions where shown):
 
 ```
-Helps PIs and research administrators evaluate whether a cost may be charged to a federal award: governing cost principles, the three-part test (allowable, allocable, reasonable), pinpoint citations, and issue spotting. Advisory only. User Guide: [URL]
+Helps PIs and research administrators evaluate whether a cost may be charged to a federal award: governing cost principles, the three-part test (allowable, allocable, reasonable), pinpoint citations, and issue spotting. 
 ```
 
 **Instructions** (recommended; this makes sure the skill handles every message in this assistant):
