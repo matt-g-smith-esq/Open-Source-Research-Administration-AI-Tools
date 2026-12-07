@@ -42,18 +42,20 @@ The font must be one that's installed where your users open Word files (for exam
 
 List the headings in the order you want them. A category you don't list keeps its standard heading and place. Categories with no costs follow the assistant's usual rules: the first seven always appear (with a "$0" line when empty), and the rest appear only when they have costs.
 
-1. Personnel *(standard: Salaries and Wages)*
-2. Fringe Benefits
-3. Equipment
-4. Travel
-5. Participant Support Costs
-6. Other Direct Costs
-7. Subawards
-8. Graduate Student Tuition *(standard: Tuition Remission)*
-9. Total Direct Costs
-10. Facilities and Administrative Costs *(standard: Indirect Costs (F&A))*
-11. Total Costs
-12. Cost Share
+Personnel (standard: Salaries and Wages)
+Fringe Benefits
+Other Direct Costs
+Travel
+Student Costs (Tuition Remission)
+Subawards
+Participant Support Costs
+Capital Expenditures (Non-Equipment)
+Capital Expenditures (Equipment $5,000+)
+Total Direct Costs
+Facilities and Administrative Costs (standard: Indirect Costs (F&A))
+Total Costs
+Cost Share
+Fee (e.g., Award Fee, Fixed-Fee)
 
 ## 4. Preferred wording
 
