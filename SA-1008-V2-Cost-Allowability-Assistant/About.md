@@ -2,7 +2,7 @@
 
 **Ask whether a cost can be charged to your federal award, and get a structured, cited answer.**
 
-"Can I charge this?" is one of the most common questions in research administration, and one of the easiest to get wrong. The Federal Cost Allowability Assistant answers it the way an experienced research administrator would: it confirms which cost principles govern your award, runs the three-part test (allowable, allocable, reasonable), cites the controlling provision down to the subsection, and states the edition of the text it relied on. It gives a recommended approach with its reasoning and encourages users to make the final decision and to consult their sponsored programs or contracting office when questions remain.
+"Can I charge this?" is one of the most common questions in research administration, and one of the easiest to get wrong. The Cost Allowability Assistant answers it the way an experienced research administrator would: it confirms which cost principles govern your award, runs the three-part test (allowable, allocable, reasonable), cites the controlling provision down to the subsection, and states the edition of the text it relied on. It gives a recommended approach with its reasoning and encourages users to make the final decision and to consult their sponsored programs or contracting office when questions remain.
 
 Built by a research administrator and attorney for the people who field these questions every day: sponsored programs and research administration offices, departmental grant managers, contracting officers, and the PIs who ask them "can I charge this?"
 
@@ -34,7 +34,7 @@ Built by a research administrator and attorney for the people who field these qu
 
 ## What's included
 
-- The Federal Cost Allowability Assistant skill (`smith-atlas-cost-allowability`) as `.skill` and `.zip`. It contains the instructions and the detailed operating logic (cost principles gate, three-part test, issue-spotting checks, and output format) in one installable package.
+- The Cost Allowability Assistant skill (`smith-atlas-cost-allowability`) as `.skill` and `.zip`. It contains the instructions and the detailed operating logic (cost principles gate, three-part test, issue-spotting checks, and output format) in one installable package.
 - Setup and use documentation (`Setup-Use-Instructions.md`), including conversation starter templates for each organization type.
 
 ---
