@@ -119,7 +119,7 @@ Create a dedicated assistant (called a Project, GPT, or agent, depending on your
 **Name**
 
 ```
-Smith-Atlas Solicitation Navigator (SA-1011-V1)
+Smith-Atlas Solicitation Navigator (SA-1011-V2)
 ```
 
 **Description** (add a link to this guide, or to your own revision of it):
