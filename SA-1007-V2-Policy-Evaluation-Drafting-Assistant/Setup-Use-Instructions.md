@@ -18,7 +18,7 @@
 | | |
 |---|---|
 | **Version** | SA-1007-V2 |
-| **Release date** | December 7, 2026 |
+| **Release date** | December 6, 2026 |
 | **Developer** | [Matt G. Smith](https://www.linkedin.com/in/mattgsmithesq/) |
 | **Contact** | matt@smith-atlas.com |
 | **Short description** | Benchmarks peer and aspirational institutions' policies into a cited Word report, records your choice and reason for each policy element in a decision record, and drafts your institution's policy in Word on your own template, screened against 2 CFR Part 200, the FAR, and NSF/NIH terms. |
@@ -158,14 +158,6 @@ In a Word template, the role header is removed automatically before the draft is
 ### Step 4 — Test it
 
 Start a conversation, attach two or three sample peer policies, and confirm that you get a Step 1 summary, a Word benchmarking report, and a Step 2 checkpoint that stops for your choices. Make your choices, and confirm that the draft follows your template.
-
----
-
-## Upgrading from version 1
-
-- Install the skill and replace the assistant's Instructions with the one-line instruction in Step 2. The skill replaces both `Loader.txt` and `Process.txt`, so remove `Process.txt` from Knowledge.
-- Rename your governance files from `Knowledge_1`, `Knowledge_2`, and so on to `Template_...` and `Guide_...`. Version 1 names still work, but the new names make each file's role clear. Replace a PDF template with its Word version so the formatting can be reused.
-- The kickoff prompt from version 1 still works, but you no longer need it: a short request with the policies attached is enough.
 
 ---
 
