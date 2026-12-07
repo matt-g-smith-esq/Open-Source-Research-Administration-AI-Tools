@@ -19,13 +19,13 @@ If you'd like help putting any of these tools to work, or building something new
 | [**SA-1006 Agent Generator Assistant**](SA-1006-Smith-Atlas-Agent-Generator-Assistant) | Interviews you about your expertise and produces a complete, guardrailed system prompt for your own custom AI assistant. No prompt-writing experience needed. | System instructions for any AI assistant platform |
 | [**SA-1007 Policy Evaluation & Drafting Assistant**](SA-1007-Smith-Atlas-Policy-Evaluation-Drafting-Assistant) | Benchmarks peer institutions' policies with traceable citations and drafts institutional policies on your templates, screened against 2 CFR Part 200, the FAR, and NSF/NIH terms. | System instructions for any AI assistant platform |
 | [**SA-1008 Federal Cost Allowability Assistant**](SA-1008-Smith-Atlas-Federal-Cost%20Allowability-Assistant) | Answers "can I charge this to my award?" by running the allowable / allocable / reasonable test with subsection-level citations and version dates. | System instructions for any AI assistant platform |
-| [**SA-1009 Contract Redline Direct**](SA-1009-Smith-Atlas-Contract%20Redline%20Direct) | Reviews a contract against your playbook and returns your own Word file with native tracked changes and margin comments. | System instructions and a contract redline engine for a code-capable AI assistant (with an optional Claude Skill) |
-| [**SA-1011 Solicitation Navigator**](SA-1011-Smith-Atlas-Solicitation-Navigator) | Extracts requirements from a funding solicitation and its amendments into a 39-element table, with page-level citations for each. | System instructions for any AI assistant platform |
+| [**SA-1009-V2 Contract Redline Direct**](SA-1009-V2-Contract-Redline-Direct) | Reviews a Word contract against a playbook you pick from your assistant's Knowledge and returns your own file with native tracked changes and margin comments. Anything it can't apply safely becomes an "ACTION NEEDED" comment with the full suggested language. Includes company and public-university playbooks in Markdown. | An Agent Skill (redline engine included) for any AI assistant that supports skills, code execution, and file creation |
+| [**SA-1011-V2 Solicitation Navigator**](SA-1011-V2-Solicitation%20Navigator) | Gives a preliminary Gift v. Sponsored Project classification, then extracts requirements from a funding solicitation and its amendments into a 39-element table, citing the source file, printed page, PDF page, and section for each. | An Agent Skill for any AI assistant that supports skills |
 | [**SA-1012 Award Setup Assistant**](SA-1012-Smith-Atlas-Award-Setup-Assistant) | Extracts 52 award administration data elements from executed grants, cooperative agreements, contracts, and their amendments to support award setup. | System instructions for any AI assistant platform |
-| [**SA-1013 Budget Justification Assistant**](SA-1013-Smith-Atlas-Budget-Justification-Assistant) | Turns a PI's completed internal budget, and statement of work if available, into a sponsor-ready budget justification in Word, using the budget's exact figures and flagging missing or unclear information as numbered Word comments. | System instructions and a process file for any AI assistant platform (best with code execution), or a Claude Skill with budget-reading and Word-building scripts |
+| [**SA-1013-V2 Budget Justification Assistant**](SA-1013-V2-Budget-Justification-Assistant) | Turns a PI's completed internal budget (.xlsx), and statement of work if available, into a sponsor-ready budget justification in Word, using the budget's exact figures and flagging missing or unclear information as numbered Word comments. Headings can cite the 2 CFR 200 Subpart E or FAR 31.2 section you name, and an optional template sets your institution's style. | An Agent Skill with budget-reading and Word-building scripts, for any AI assistant that supports skills and code execution |
 | [**SA-2001H Contract Negotiation Assistant**](SA-2001H-Smith-Contract-Negotiation-Assistant) | A Microsoft Word add-in that redlines the open document against your playbook, using a cloud AI engine or one hosted on your own infrastructure. **Draft release.** | Software (Node.js backend and Word add-in), with a full build guide |
 
-Each folder contains an **About** file describing the tool in detail, the files you need, setup instructions, and a link to a short overview video.
+Each folder contains an **About** file describing the tool in detail, along with the files you need and setup instructions. V2 tools are packaged as installable Agent Skills (a `.skill` file and a matching `.zip`) and include a **Setup-Use-Instructions** file.
 
 ## How they're built
 
@@ -34,14 +34,14 @@ The tools share a few design principles:
 - **The human makes the final call.** Every tool keeps a qualified person in the loop and says so in its output. None of them approve, sign, submit, or decide anything on their own.
 - **Answers you can check.** Wherever a tool relies on a source, it cites it precisely (the regulation subsection, the solicitation page, the playbook rule) so you can verify it quickly.
 - **Your rules, not generic ones.** Contract tools enforce the positions in *your* playbook. Policy and compliance tools work from the documents *you* provide.
-- **Works with the AI you already have.** Most tools are platform-agnostic system instructions for Claude, ChatGPT, Gemini, Microsoft Copilot, or an in-house assistant. There's no new subscription to buy.
+- **Works with the AI you already have.** Tools are either platform-agnostic system instructions for Claude, ChatGPT, Gemini, Microsoft Copilot, or an in-house assistant, or Agent Skills you install in any AI assistant that supports them. There's no new subscription to buy.
 - **Efficient by design.** Instructions are written to keep token usage, and therefore cost and energy use, down.
 
 ## Getting started
 
 1. Open the folder for the tool you want and read its **About** file.
-2. Watch the overview video linked at the bottom of the About file.
-3. Follow the setup instructions included in the folder. Most of the prompt-based tools take 10 to 20 minutes to set up.
+2. If the About file links an overview video, watch it.
+3. Follow the setup instructions included in the folder. Most tools take 10 to 20 minutes to set up; the V2 skills take about ten.
 
 ## Important
 
