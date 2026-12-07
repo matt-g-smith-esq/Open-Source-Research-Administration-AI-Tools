@@ -18,7 +18,7 @@
 |---|---|
 | **Version** | SA-1009-V2 |
 | **Release date** | December 4, 2026 |
-| **Developer** | Matt G. Smith |
+| **Developer** | [Matt G. Smith](https://www.linkedin.com/in/mattgsmithesq/) |
 | **Contact** | matt@smith-atlas.com |
 | **Short description** | An AI contract-review assistant that redlines contracts against your organization's contracting playbooks and returns your own Microsoft Word document with tracked changes (accept/reject-able in Word's Review pane) and margin comments explaining each change. |
 | **AI tool requirements** | Any AI tool that supports **Agent Skills** and has **code execution** and **file creation** enabled. Use your provider's most capable model. |
