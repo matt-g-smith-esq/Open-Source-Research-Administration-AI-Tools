@@ -18,13 +18,13 @@ Built by an attorney and contracts professional for people who know their field 
   - five quick tests to run before your team relies on it;
   - troubleshooting.
 - **Speaks your language.** Run the interview in any language and choose the language of the finished assistant. English and Spanish are built in.
-- **Grows with you.** Every assistant keeps your interview answers, so you can come back, say "Update my assistant," and change it in minutes. You can also convert an existing assistant's instructions, including SA-1006-V1 Loader and Process files.
+- **Grows with you.** Every assistant keeps your interview answers, so you can come back, say "Update my assistant," and change it in minutes. You can also convert an existing assistant's instructions.
 
 ## What it does not do
 
 - **It does not replace your judgment.** The assistants it builds offer drafts, recommendations and analysis for a qualified person to review and decide on. Their output is AI-generated and must be verified before anyone relies on it.
-- **It does not know your organization's rules unless you provide them.** Policies, regulations and governing terms come from the documents you place in each assistant's Knowledge, with cover sheets that give their version or effective date.
-- **It won't design assistants for a small set of prohibited purposes**, such as fraud, harassment, or signing and approving on an organization's behalf without a person deciding.
+- **It does not know your organization's rules unless you provide them.** Policies, regulations, and governing terms come from the documents you place in each assistant's Knowledge, with cover sheets that give their version or effective date.
+- **It won't design assistants for a small set of prohibited purposes**, such as fraud, harassment, child endangerment, or signing and approving on an organization's behalf without a person deciding.
 - **It is not a hosted service.** It runs inside your own AI assistant subscription.
 
 ## What you'll need
