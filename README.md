@@ -1,4 +1,4 @@
-# Open-Source AI Tools for Contracting, Compliance, and Research Administration
+# Open-Source AI Tools for Research Administration
 
 This repository holds free, open-source AI tools from [Smith-Atlas LLC](https://www.smith-atlas.com). They're built for the people who handle regulatory, compliance, and contracting work every day: attorneys, contract managers, procurement offices, sponsored programs offices, and research administrators.
 
