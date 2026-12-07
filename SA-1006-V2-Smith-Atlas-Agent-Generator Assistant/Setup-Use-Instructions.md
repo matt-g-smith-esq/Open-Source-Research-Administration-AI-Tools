@@ -18,7 +18,7 @@
 | | |
 |---|---|
 | **Version** | SA-1006-V2 |
-| **Release date** | December 7, 2026 |
+| **Release date** | December 6, 2026 |
 | **Developer** | Matt G. Smith |
 | **Contact** | matt@smith-atlas.com |
 | **Short description** | An AI assistant that interviews you about the custom assistant you want and builds it for you as an installable Agent Skill (.zip), with its own setup and user guide. |
