@@ -19,7 +19,7 @@
 |---|---|
 | **Version** | SA-1006-V2 |
 | **Release date** | December 6, 2026 |
-| **Developer** | Matt G. Smith |
+| **Developer** | [Matt G. Smith](https://www.linkedin.com/in/mattgsmithesq/) |
 | **Contact** | matt@smith-atlas.com |
 | **Short description** | An AI assistant that interviews you about the custom assistant you want and builds it for you as an installable Agent Skill (.zip), with its own setup and user guide. |
 | **AI tool requirements** | Any AI tool that supports **Agent Skills** and has **code execution** and **file creation** enabled. Use your provider's most capable model. The assistants it builds need only Agent Skills support. |
