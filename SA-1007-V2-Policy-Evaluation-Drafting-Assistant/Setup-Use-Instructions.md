@@ -8,8 +8,7 @@
 2. [Using the assistant](#using-the-assistant)
 3. [Reading the output](#reading-the-output)
 4. [One-time setup](#one-time-setup)
-5. [Upgrading from version 1](#upgrading-from-version-1)
-6. [Troubleshooting](#troubleshooting)
+5. [Troubleshooting](#troubleshooting)
 
 ---
 
