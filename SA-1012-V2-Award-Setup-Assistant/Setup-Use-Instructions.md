@@ -8,8 +8,7 @@
 2. [Using the assistant](#using-the-assistant)
 3. [What you receive](#what-you-receive)
 4. [One-time setup](#one-time-setup)
-5. [Upgrading from SA-1012-V1](#upgrading-from-sa-1012-v1)
-6. [Troubleshooting](#troubleshooting)
+5. [Troubleshooting](#troubleshooting)
 
 ---
 
