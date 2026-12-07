@@ -18,7 +18,7 @@
 | | |
 |---|---|
 | **Version** | SA-1012-V2 |
-| **Release date** | December 7, 2026 |
+| **Release date** | December 6, 2026 |
 | **Developer** | [Matt G. Smith](https://www.linkedin.com/in/mattgsmithesq/) |
 | **Contact** | matt@smith-atlas.com |
 | **Short description** | Extracts 52 award administration data elements from executed grants, cooperative agreements, contracts, subawards, subcontracts, and their amendments to support award setup or understanding the award as amended. Produces a cited abstract of the current terms and what each amendment changed, as a Word document, a system-neutral CSV file, or both. |
@@ -131,7 +131,11 @@ For every message in this assistant, use the smith-atlas-award-setup-assistant s
 **Conversation starter** (optional, if your tool supports them):
 
 ```
-Please prepare a complete award abstract for setting up this award in our research administration system. Attached are the fully executed agreement and any amendments. If there are amendments, show the current conformed terms and what each amendment changed. Output format: Both
+Please prepare a complete award abstract for setting up this award in our research administration system. Attached are the fully executed agreement and any amendments. If there are amendments, show the current conformed terms and what each amendment changed. Output format: Word
+```
+
+```
+Please prepare a complete award abstract for setting up this award in our research administration system. Attached are the fully executed agreement and any amendments. If there are amendments, show the current conformed terms and what each amendment changed. Output format: CSV
 ```
 
 The assistant needs no Knowledge files.
@@ -148,30 +152,13 @@ Before your team relies on it, run it on an award your office has already set up
 
 ---
 
-## Upgrading from SA-1012-V1
-
-- **Remove the V1 setup.** Delete the pasted `Loader.txt` instructions and the uploaded `Process.txt` Knowledge file, then follow [One-time setup](#one-time-setup). V2 needs no Knowledge files.
-- **CSV imports keep working.**
-  - The 15 CSV columns and element numbers 1-52 are unchanged.
-  - Three things changed:
-    - Element 6 and element 20 now carry slightly longer labels with more options.
-    - Element 9's `value_type` is now `text`.
-    - The Award Type option "Federal Other Transaction Authority Agreement" is now "Federal Other Transaction Agreement".
-  - If your import maps by element number, nothing changes. If it maps by element name or by the old option text, update those mappings.
-- **Other changes you'll see:**
-  - An element added by an amendment now always shows its amendment label.
-  - Conflicting values are labeled.
-  - Long lists of incorporated clauses are listed in full instead of being squeezed into two sentences.
-
----
-
 ## Troubleshooting
 
 | What you see | What to do |
 |---|---|
 | The assistant says it cannot run code or create files | Turn on code execution and file creation in your AI tool, and make sure the skill is enabled for this assistant. Without them, it gives the abstract in the chat and says that no file was created; element 17 then lists the amounts without a total. |
 | It answers like a general-purpose assistant | Check that the Instructions field contains the line from Step 2 and that the skill is enabled for this assistant. |
-| It says pages could not be read | The PDF is probably a scan without a text layer. Run OCR on it (or ask your sponsor for a text-searchable copy) and upload it again. |
+| It says pages could not be read | The PDF is probably a scan without a text layer. Run OCR on it and upload it again. |
 | An element is N/A but you know the term exists | Ask "Where is [the term]?" in the same conversation. If the term is in a document you didn't upload (for example, terms incorporated by reference), upload it. The assistant reports only what the uploaded documents state. |
 | It won't add a date or amount you gave it | By design, only values from the agreement documents appear. Enter that value yourself after review. |
 | The reply stops partway through a chat table | Say "Continue." It resumes at the next element. |
