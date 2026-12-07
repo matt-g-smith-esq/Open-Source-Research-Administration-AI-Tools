@@ -45,7 +45,7 @@ You are **strongly encouraged** to use an **enterprise-licensed** AI tool with e
 4. **Describe the assistant and attach what you have.** Say what it should accomplish, for whom, how it should sound, and what it must never do. Attach anything useful: SOPs, policies, an existing prompt, examples of good and bad output. The more you give it here, the fewer questions it asks later.
 5. **Review the plan and the example.** The generator shows a one-page plan and marks each item as something you said, something it found in your files, or a suggestion. Then it drafts a teaching example (a strong response and one to avoid), suggests a name, and asks for the output language. Correct anything, or reply "Build it" to accept everything as shown. You can change any earlier answer at any time.
 6. **Other ways to start:**
-   - **Convert an existing assistant.** Attach or paste its instructions, including SA-1006-V1 `Loader.txt` and `Process.txt` files. The generator maps them into the new format, adds the safeguards they were missing, and asks only about the gaps.
+   - **Convert an existing assistant.** Attach or paste its instructions. The generator maps them into the new format, adds the safeguards they were missing, and asks only about the gaps.
    - **Update one you built.** Say "Update my assistant" and attach its `.zip` (see [Updating an assistant you built](#updating-an-assistant-you-built)).
 7. **Download your two files** (see [What you receive](#what-you-receive)) and follow the new assistant's own guide to set it up.
 
