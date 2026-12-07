@@ -118,6 +118,10 @@ For every message in this assistant, use the smith-atlas-agent-generator skill a
 Start the interview.
 ```
 
+```
+Empieza la entrevista
+```
+
 The generator needs no Knowledge files.
 
 ### Step 3: Test it
