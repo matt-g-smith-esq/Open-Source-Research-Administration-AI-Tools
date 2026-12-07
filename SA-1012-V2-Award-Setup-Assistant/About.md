@@ -2,7 +2,7 @@
 
 **Turn an executed award into a cited, ready-to-enter setup abstract.**
 
-Executed grants and contracts scatter the terms needed for award setup across dozens of pages, exhibits, and amendments. The Award Setup Assistant reads the fully executed agreement your team uploads (a grant, cooperative agreement, contract, subaward, or subcontract, plus any amendments) and extracts the terms needed for post-award administration into a structured, traceable abstract: nine sections and 52 elements, from award numbers and project periods to F&A rates, reporting requirements, intellectual property, and termination provisions.
+Executed awards scatter the terms needed for award setup across dozens of pages, exhibits, and amendments. The Award Setup Assistant reads the fully executed agreement your team uploads (a grant, cooperative agreement, contract, subaward, or subcontract, plus any amendments) and extracts the terms needed for post-award administration into a structured, traceable abstract: nine sections and 52 elements, from award numbers and project periods to F&A rates, reporting requirements, intellectual property, and termination provisions.
 
 Built by an attorney and contracts professional for post-award research administrators, data entry specialists, and anyone who needs to understand an award as amended.
 
@@ -26,19 +26,6 @@ Built by an attorney and contracts professional for post-award research administ
 - **It does not give allowability determinations, negotiation positions, redlines, or opinions** on whether terms are favorable, and it does not resolve conflicting terms. It reports what the agreement says.
 - **It does not answer what a regulation requires.** It abstracts agreement terms only.
 - **It is not a hosted service.** It runs inside your own AI assistant subscription.
-
-## What's new in V2
-
-- **Delivered as a single installable skill.** No separate Loader or Process files to paste and upload.
-- **A build-and-check script** for the Word and CSV files.
-- **More options for two elements:**
-  - Payment Structure adds fixed-amount, time-and-materials, and labor-hour.
-  - Program Income adds cost sharing or matching.
-- **Clearer rules for edge cases:**
-  - execution versus effective dates;
-  - amendments that state a revised total;
-  - conflicting values;
-  - long lists of incorporated clauses.
 
 ## What you'll need
 
